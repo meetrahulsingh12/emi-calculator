@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f9;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.box {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 360px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 20px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 14px 0 5px;
+  color: #475569;
+}
+
+.row-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 14px 0 5px;
+}
+
+.row-label label {
+  margin: 0;
+}
+
+.toggle {
+  display: flex;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.toggle button {
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: bold;
+  border: none;
+  background: #f8fafc;
+  color: #475569;
+  cursor: pointer;
+}
+
+.toggle button.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+input {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.calc-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 11px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.calc-btn:hover {
+  background: #1d4ed8;
+}
+
+.error {
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-top: 14px;
+  text-align: center;
+}
+
+.result {
+  background: #eff6ff;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 16px;
+}
+
+.result p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 8px 0;
+  font-size: 14px;
+  color: #334155;
+}
+
+.result .main-emi {
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #dbeafe;
+  color: #1e3a8a;
+}
+
+.result .main-emi strong {
+  font-size: 18px;
+  color: #1d4ed8;
+}
+
+.result .total-row {
+  padding-top: 8px;
+  margin-top: 8px;
+  border-top: 1px dashed #bfdbfe;
+  color: #0f172a;
+}
+
+input::placeholder{
+  color:#dc2626
+}
